@@ -1,0 +1,163 @@
+commit 130c6b6c259684dbe3bc241da3c79702f5e88081
+Author: Saya-Gurun <gurunnurkhalik101@gmail.com>
+Date:   Thu Dec 24 18:22:25 2026 +0700
+
+    update controller
+
+ app/Http/Controllers/AdminController.php | 288 +++++++++++++++++++++++++++++++
+ 1 file changed, 288 insertions(+)
+
+commit 3f87edd71b797308d403a2a1f8476ea088dee4e2
+Merge: 620bc0d fb2fc28
+Author: Saya-Gurun <gurunnurkhalik101@gmail.com>
+Date:   Thu Dec 24 18:20:17 2026 +0700
+
+    Merge branch 'main' of https://github.com/sulaimanaldy49-cell/app-temuin
+
+commit 620bc0d8b4d98b0b835eebf2540949dd402a8e61
+Author: Saya-Gurun <gurunnurkhalik101@gmail.com>
+Date:   Thu Dec 24 18:19:58 2026 +0700
+
+    update migrasi
+
+ .../2026_12_24_111923_create_temuin_tables.php     | 123 +++++++++++++++++++++
+ 1 file changed, 123 insertions(+)
+
+commit fb2fc28b8ce635da71901329a300ef6d1b8bb46b
+Author: Malik_Orang_Kaya <19251411Gbsi.ac.id>
+Date:   Thu Dec 24 17:53:32 2026 +0700
+
+    apdet kategori
+
+ app/Models/Category.php | 42 ++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 42 insertions(+)
+
+commit 9778f957c8612dea3ba89bca054123c8914cc7ce
+Author: Malik_Orang_Kaya <19251411Gbsi.ac.id>
+Date:   Thu Dec 24 17:36:27 2026 +0700
+
+    apdet aktiviti admin
+
+ app/Models/AdminActivity.php | 66 ++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 66 insertions(+)
+
+commit afc575634933f6b1be4102475d4b742086b7b7e6
+Author: Malik_Orang_Kaya <19251411Gbsi.ac.id>
+Date:   Thu Dec 24 17:12:25 2026 +0700
+
+    apdet claim.php
+
+ app/Models/claim.php | 188 +++++++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 188 insertions(+)
+
+commit 118e2abe18791421e03aec21dde0aa864e539fd3
+Author: aldyy <sulaimanaldy49@gmail.com>
+Date:   Thu Dec 24 16:52:46 2026 +0700
+
+    update handover.php
+
+ app/Models/handover.php | 172 ++++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 172 insertions(+)
+
+commit 27a7d0ac7eec8866af7c06aea7f4663b385124e8
+Author: aldyy <sulaimanaldy49@gmail.com>
+Date:   Thu Dec 24 16:47:24 2026 +0700
+
+    update itemmatch
+
+ app/Models/itemmatch.php | 137 +++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 137 insertions(+)
+
+commit ca9ad221b3f216bb12e7c4f5a9c8dadd9197f725
+Author: aldyy <sulaimanaldy49@gmail.com>
+Date:   Thu Dec 24 16:07:56 2026 +0700
+
+    update report.php
+
+ app/Models/report.php | 244 ++++++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 244 insertions(+)
+
+commit 5b7a77f3d5254fc4699ff6dc0b0d19d6d345a969
+Author: Malik_Orang_Kaya <19251411Gbsi.ac.id>
+Date:   Sat Dec 5 20:12:23 2026 +0700
+
+    update viewss
+
+ resources/views/welcome.blade.php | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 2268854a4da8bba7d82421496ff0fcb417623a37
+Author: aldyy <sulaimanaldy49@gmail.com>
+Date:   Sat Dec 5 20:09:06 2026 +0700
+
+    update views
+
+ resources/views/welcome.blade.php | 232 ++------------------------------------
+ 1 file changed, 10 insertions(+), 222 deletions(-)
+
+commit 3ba9a19c3fcd75db99c52b2eb22963d69596deeb
+Author: aldyy <sulaimanaldy49@gmail.com>
+Date:   Sat Dec 5 18:50:57 2026 +0700
+
+    first commit
+
+ .editorconfig                                      |   18 +
+ .env.example                                       |   65 +
+ .gitattributes                                     |   11 +
+ .gitignore                                         |   27 +
+ .npmrc                                             |    2 +
+ AGENTS.md                                          |   47 +
+ CLAUDE.md                                          |   47 +
+ README.md                                          |   58 +
+ app/Http/Controllers/Controller.php                |    8 +
+ app/Models/User.php                                |   32 +
+ app/Providers/AppServiceProvider.php               |   24 +
+ artisan                                            |   18 +
+ bootstrap/app.php                                  |   21 +
+ bootstrap/cache/.gitignore                         |    2 +
+ bootstrap/providers.php                            |    7 +
+ composer.json                                      |   86 +
+ composer.lock                                      | 8534 ++++++++++++++++++++
+ config/app.php                                     |  126 +
+ config/auth.php                                    |  117 +
+ config/cache.php                                   |  136 +
+ config/database.php                                |  184 +
+ config/filesystems.php                             |   80 +
+ config/logging.php                                 |  140 +
+ config/mail.php                                    |  118 +
+ config/queue.php                                   |  129 +
+ config/services.php                                |   38 +
+ config/session.php                                 |  233 +
+ database/.gitignore                                |    1 +
+ database/factories/UserFactory.php                 |   45 +
+ .../0001_01_01_000000_create_users_table.php       |   49 +
+ .../0001_01_01_000001_create_cache_table.php       |   35 +
+ .../0001_01_01_000002_create_jobs_table.php        |   59 +
+ database/seeders/DatabaseSeeder.php                |   25 +
+ package.json                                       |   19 +
+ phpunit.xml                                        |   36 +
+ public/.htaccess                                   |   25 +
+ public/favicon.ico                                 |    0
+ public/index.php                                   |   20 +
+ public/robots.txt                                  |    2 +
+ resources/css/app.css                              |    9 +
+ resources/js/app.js                                |    1 +
+ resources/views/welcome.blade.php                  |  223 +
+ routes/console.php                                 |    8 +
+ routes/web.php                                     |    7 +
+ storage/app/.gitignore                             |    4 +
+ storage/app/private/.gitignore                     |    2 +
+ storage/app/public/.gitignore                      |    2 +
+ storage/framework/.gitignore                       |   10 +
+ storage/framework/cache/.gitignore                 |    4 +
+ storage/framework/cache/data/.gitignore            |    2 +
+ storage/framework/cache/locks/.gitignore           |    2 +
+ storage/framework/sessions/.gitignore              |    2 +
+ storage/framework/testing/.gitignore               |    2 +
+ storage/framework/views/.gitignore                 |    2 +
+ storage/logs/.gitignore                            |    2 +
+ tests/Feature/ExampleTest.php                      |   19 +
+ tests/TestCase.php                                 |   10 +
+ tests/Unit/ExampleTest.php                         |   16 +
+ vite.config.js                                     |   24 +
+ 59 files changed, 10975 insertions(+)
